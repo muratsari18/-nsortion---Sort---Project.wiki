@@ -10,3 +10,8 @@
                    ###  1                 ###   4            ###     6              ###   8
           
              0              2                                                                        9    
+
+
+
+
+https://app.patika.dev/muratsari
