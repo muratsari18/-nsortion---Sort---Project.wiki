@@ -15,3 +15,5 @@ Yukarıdaki dizinin sort türüne göre aşamalarını yazınız.
 ---------------------------------------------------------
 # Soru 2:Big-O gösterimini yazınız.
 O(nlogn)
+
+https://app.patika.dev/muratsari
